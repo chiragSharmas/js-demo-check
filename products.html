@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products Page</title>
+    <link rel="stylesheet" href="products.css">
+</head>
+<body>
+    <main>
+        <!-- Sidebar for filters -->
+        <div class="sidebar">
+          <div class="filter-group">
+            <h3>Price Range</h3>
+            <input type="range" min="1" max="40" step="2" id="priceRange">
+            <p>Max Price: ₹<span id="priceValue">10</span></p>
+          </div>
+        
+    
+          <!-- A to Z Sorting Dropdown -->
+          <div class="filter-group">
+            <h3>Sort By</h3>
+            <select id="sortBy">
+              <option value="default">Default</option>
+              <option value="atoz">Low to High</option>
+              <option value="ztoa">High to Low</option>
+            </select>
+          </div>
+    
+          <!-- Search UI -->
+          <div class="filter-group">
+            <h3>Search</h3>
+            <input type="text" id="searchInput" placeholder="Search for art..." />
+            <button id="searchBtn">Search</button>
+          </div>
+        </div>
+        </main>
+    <div class="main-container" id="products-container">
+
+        <!-- <div class="poster-container">
+                       <div class="image-container">
+                           <img
+                             src="/movies-project/the-ghost-of-sierra-de-cobre-1964.jpg"
+                             alt="icon"
+                           />
+                           <div class="para">
+                            <p class="Movie-name">Movie Name</p>
+                            <p class="overview-name">Description</p>
+                            <p class ="price-name">price</p>
+                        </div>
+                        </div>
+                      
+                          
+                           
+                        
+                       </div> -->
+
+                       
+
+
+
+
+    </div>
+    <script src="/flipkart/products.js"></script>
+</body>
+</html>

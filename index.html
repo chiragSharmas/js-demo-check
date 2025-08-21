@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShipArt - Artist's Home</title>
+  <link rel="stylesheet" href="index.css">
+  
+</head>
+<body>
+
+  <header>
+    <div class="logo">Ship<span>Art</span> <small>Artist's Home</small></div>
+    <nav>
+      <a href="/flipkart/products.html">Products</a>
+      <a href="#">Cart</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Sidebar for filters -->
+    <div class="sidebar">
+      <div class="filter-group">
+        <h3>Price Range</h3>
+        <input type="range" min="0" max="10000" step="100" id="priceRange">
+        <p>Max Price: ₹<span id="priceValue">5000</span></p>
+      </div>
+
+      <!-- A to Z Sorting Dropdown -->
+      <div class="filter-group">
+        <h3>Sort By</h3>
+        <select id="sortBy">
+          <option value="default">Default</option>
+          <option value="atoz">Low to High</option>
+          <option value="ztoa">High to Low</option>
+        </select>
+      </div>
+
+      <!-- Search UI -->
+      <div class="filter-group">
+        <h3>Search</h3>
+
+        <input type="text" id="searchInput" placeholder="Search for art..." />
+        <button id="searchBtn">Search</button>
+      </div>
+    </div>
+
+    <!-- Main container -->
+    <div class="container">
+      <h2>Welcome to</h2>
+      <h1><span class="highlight">Artist's Home</span> <br> Ship<span>Art</span></h1>
+      <button>Browse Products</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>
+      Policies: <a href="#">Return Policy</a> | <a href="#">Terms of Use</a> | 
+      <a href="#">Security</a> | <a href="#">Privacy</a> | <a href="#">Infringement</a>
+    </p>
+    <p>&copy; 2007-2024 ShipArt</p>
+    <p><a href="#">Need Help? Visit the help center.</a></p>
+  </footer>
+
+  <script src="/flipkart/index.js">
+   
+
+  </script>
+
+</body>
+</html>
